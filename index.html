@@ -1,53 +1,32 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#eee5d8">
-    <meta name="description" content="">
-    <meta property="og:title" content="Descubra">
-    <meta property="og:description" content="">
-    <title>Descubra</title>
+    <meta name="description" content="Um encontro pra continuar nossa partida de It Takes Two.">
+    <meta property="og:title" content="It Takes Two — Date EAD 2.0 - As duas torres">
+    <meta property="og:description" content="Vamo?">
+    <title>It Takes Two — Date EAD 2.0 - As duas torres</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
   </head>
   <body>
     <main class="invitation">
-      <p class="page-note">feito com carinho para você</p>
-      <section class="paper-card" aria-labelledby="invitation-title">
-        <span class="tape" aria-hidden="true"></span>
-        <p class="eyebrow" id="invitation-eyebrow">CHÁ DE REVELAÇÃO DO DATE</p>
-        <img class="illustration" src="assets/envelope.svg" alt="" width="240" height="160">
-        <div class="message" id="invitation-message" aria-live="polite" aria-atomic="true">
-          <h1 id="invitation-title">Date <em>EAD 2.0</em></h1>
-          <p class="reveal-description" id="invitation-description">Com comidinhas, musiquinhas e vinho 🍷🎨</p>
-          <p class="question" id="invitation-question">Aceita?</p>
+      <article class="poster" aria-labelledby="poster-title">
+        <p class="poster-eyebrow">Date EAD 2.0 - As duas torres</p>
+        <h1 class="poster-title" id="poster-title">It Takes Two</h1>
+        <p class="poster-subtitle">Vamo?</p>
+        <div class="poster-art" aria-hidden="true">
+          <img src="assets/joguinho.svg" alt="" width="240" height="160">
         </div>
-        <div class="button-area button-area--reveal">
-          <button class="accept-button" id="accept-button" type="button">Sim ❤️</button>
-          <button class="decline-button" id="reject-button" type="button">Não</button>
-        </div>
-        <fieldset class="activity-choice" id="activity-choice" hidden>
-          <legend id="activity-prompt"></legend>
-          <div class="activity-grid" id="activity-options"></div>
-          <p class="selection-feedback" id="selection-feedback" role="status" aria-atomic="true"></p>
-          <button class="accept-button view-invitation" id="view-invitation" type="button" disabled>Ver convite</button>
-        </fieldset>
-        <p class="card-note" id="invitation-note">Um datezinho gostoso</p>
-      </section>
-      <section class="poster" id="final-invitation" aria-labelledby="poster-title" hidden>
-        <p class="poster-eyebrow" id="poster-eyebrow"></p>
-        <h1 class="poster-title" id="poster-title" tabindex="-1"></h1>
-        <p class="poster-subtitle" id="poster-subtitle"></p>
-        <div class="poster-art">
-          <img id="poster-image" alt="" width="240" height="160">
-          <p class="poster-activity" id="poster-activity"></p>
-        </div>
-        <p class="poster-description" id="poster-description"></p>
-        <dl class="poster-details" id="poster-details"></dl>
-        <ul class="poster-extras" id="poster-extras"></ul>
-        <button class="decline-button" id="change-activity" type="button">Trocar atividade</button>
-      </section>
+        <p class="poster-date"><time datetime="2026-12-12">Sábado, 12 de dezembro</time></p>
+        <p class="poster-time">Horário sugerido</p>
+        <ul class="time-zones" aria-label="Horários locais">
+          <li><time datetime="2026-12-12T12:00:00-03:00">12h</time> <span>Brasília</span></li>
+          <li><time datetime="2026-12-12T16:00:00+01:00">16h</time> <span>Holanda</span></li>
+        </ul>
+        <a class="calendar-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=It%20Takes%20Two%20%E2%80%94%20Date%20EAD%202.0%20-%20As%20duas%20torres&amp;dates=20261212T150000Z%2F20261212T160000Z&amp;details=Bora%20continuar%20de%20onde%20paramos%3F%20Hor%C3%A1rio%20sugerido%2C%20a%20combinar.">Salvar no Google Agenda</a>
+      </article>
     </main>
   </body>
 </html>
